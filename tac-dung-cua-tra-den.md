@@ -31,7 +31,7 @@ Trà đen rất được giới nữ ưa chuộng ngoài việc tiêu mỡ giả
 **Lưu ý:**
 
 Trà có rất nhiều tác dụng tốt nhưng không phải thuốc chữa bệnh. Uống trà là thói quen tốt giúp duy trì sức khỏe. Tuy nhiên, uống như thế nào là đúng thì lại là chuyện khác. Bất cứ thứ gì kể cả cơm ăn, nước uống cũng cần đủ chứ không nên thiếu hoặc thừa!
-
+Xem nội dung khác về trà đen có thực sự phòng chống ung thư không: [https://www.linkedin.com/pulse/tra-den-co-phong-chong-ung-thu-khong-do-tea/](https://www.linkedin.com/pulse/tra-den-co-phong-chong-ung-thu-khong-do-tea/)
 Chúc các bạn thưởng trà vui!
 Theo Dotea
 
