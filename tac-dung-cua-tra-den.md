@@ -2,7 +2,7 @@ Với một Tây phương Văn Minh và thực dụng, họ không chỉ quan t�
 
 “Trà khởi đầu là một dược liệu, sau biến thành một thức uống.”- (Trà Thư- Kakuzo Okakura)
 Đó là câu mở đầu cho tác phẩm nổi tiếng “Trà Thư” (The book of tea) của nhà nghiên cứu Kakuzo Okakura. Chỉ một câu khẳng định đó thôi, cũng đủ nói lên những tác dụng tuyệt vời mà trà mang lại. Tác giả viết cuốn sách đó nhằm giới thiệu và truyền bá văn hóa Nhật Bản tới các nước phương Tây (đầu thế kỷ 20), nhưng với một Tây phương Văn Minh và thực dụng, họ không chỉ quan tâm về trà trên khía cạnh văn hóa, mà quan trọng nhất với họ đó là: tác dụng của trà đen- thứ nước làm mê mẩn cả Âu châu thời bấy giờ.
-Tham khảo thêm trà đen là gì và tác dụng tuyệt vời của trà đen: 
+Tham khảo thêm trà đen là gì và tác dụng tuyệt vời của trà đen: [dotea.vn/bai-viet/tac-dung-cua-tra-den-82.html](https://dotea.vn/bai-viet/tac-dung-cua-tra-den-82.html)
 
 ## Chúng ta hãy cùng điểm qua một số tác dụng của trà đen mang lại tuyệt vời như thế nào nhé!
 
